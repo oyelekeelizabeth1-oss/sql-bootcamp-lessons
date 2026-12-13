@@ -1,5 +1,3 @@
-DROP DATABASE world_layoffs;
-
 
 SELECT *
 FROM layoffs;
