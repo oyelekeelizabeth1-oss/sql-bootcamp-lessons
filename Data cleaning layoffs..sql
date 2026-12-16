@@ -2,11 +2,11 @@
 SELECT *
 FROM layoffs;
 
--- STEPS TO FOLLOW WHEN CLEANING A DATA--
+-- STEPS TO FOLLOW WHEN CLEANING DATA--
 -- Remove Duplicates --
 -- Standardize the Data --
 -- Null Values or blank values --
--- Remove Any Columns  or Rows --
+-- Remove Unnecessary Columns  or Rows --
 
 
 -- Create a staging table to work with a copy of the original data--
@@ -206,3 +206,6 @@ FROM layoffs_staging2;
 -- Remove the row_num column used during duplicate identification
 ALTER TABLE layoffs_staging2
 DROP COLUMN row_num;
+
+SELECT *
+FROM layoffs_staging2;
