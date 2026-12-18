@@ -1,51 +1,77 @@
-# My SQL Learning Journey
+# SQL Data Cleaning and Exploratory Data Analysis
 
-Welcome to my SQL learning repository!
+## Project Overview
 
-I'm Elizabeth, a Biochemistry graduate exploring Data Analytics. This repository documents my progress as I learn SQL, practise writing queries and work on data analysis projects.
+This project focuses on exploring a layoffs dataset using SQL. I worked on two main stages: Data Cleaning and Exploratory Data Analysis (EDA).
 
-## What I've Learned
+The first stage involved preparing the dataset by checking for duplicates, handling missing values, standardising data and removing incomplete records.
 
-Throughout my SQL learning journey, I've covered:
-
-- SELECT, WHERE and ORDER BY statements
-- Aggregate functions
-- GROUP BY and HAVING
-- Joins (INNER, LEFT, RIGHT and SELF JOIN)
-- UNION and UNION ALL
-- String functions
-- CASE statements
-- Subqueries and Common Table Expressions (CTEs)
-- Window functions
-- Temporary tables
-- Stored procedures
-- Triggers and events
-
-## Projects
-
-### 1. Data Cleaning Project
-
-Worked with a layoffs dataset to practise cleaning and preparing data for analysis.
-
-Some of the tasks included:
-- Removing duplicate records
-- Standardising data
-- Handling NULL and blank values
-- Cleaning date columns
-
-### 2. Exploratory Data Analysis (EDA)
-
-Used SQL to explore the layoffs dataset, identify patterns and examine trends in company layoffs.
+After cleaning the data, I carried out exploratory analysis to understand the layoffs recorded across different companies, industries, countries and years.
 
 ## Tools Used
 
 - MySQL
 - MySQL Workbench
 
-## Learning in Progress
+## Project Files
 
-I'm continuously improving my SQL skills and building practical projects as I progress towards becoming a Data Analyst.
+- `Data Cleaning.sql` – Contains the SQL queries used to clean and prepare the dataset.
+- `Exploratory Data Analysis.sql` – Contains the queries used to explore the cleaned dataset and identify patterns in the layoffs data.
 
-Next up: Excel!
+## 1. Data Cleaning
 
-Thanks for visiting my repository.
+The data cleaning stage involved preparing the dataset for analysis.
+
+Some of the steps carried out include:
+
+- Creating staging tables to preserve the original dataset.
+- Identifying and removing duplicate records using `ROW_NUMBER()`.
+- Standardising company names and industry entries.
+- Using `TRIM()` to remove unwanted spaces.
+- Converting blank values to `NULL`.
+- Populating missing industry values where possible using a self-join.
+- Converting the date column to the appropriate date format.
+- Removing records where both total layoffs and percentage laid off were missing.
+
+## 2. Exploratory Data Analysis (EDA)
+
+After cleaning the dataset, I explored it to understand the layoffs data and identify different patterns.
+
+Some of the areas explored include:
+
+- Identifying the highest number and percentage of layoffs.
+- Finding companies that laid off 100% of their workforce.
+- Analysing total layoffs by company, industry and country.
+- Examining layoffs across different years and company stages.
+- Analysing monthly layoffs and calculating rolling totals.
+- Identifying the top five companies with the highest layoffs for each year using `DENSE_RANK()`.
+
+## SQL Skills Demonstrated
+
+Through this project, I practised and applied several SQL concepts, including:
+
+- Aggregate functions
+- GROUP BY and ORDER BY
+- Joins and self-joins
+- Common Table Expressions (CTEs)
+- Window functions
+- ROW_NUMBER() and DENSE_RANK()
+- CASE statements
+- String functions
+- Date functions
+- Data standardisation and handling missing values
+
+## What I Learned
+
+Working on this project helped me understand how SQL can be used to clean, organise and analyse real-world datasets.
+
+I also gained more practical experience working with CTEs, joins and window functions, particularly when identifying duplicates, calculating rolling totals and ranking companies.
+
+This project was an opportunity to practise what I had learned and become more comfortable working with SQL beyond individual lessons.
+
+
+## Credits
+
+This project was completed as part of my SQL learning journey, using the SQL tutorials by Alex The Analyst as a learning resource.
+
+The project helped me practise data cleaning and exploratory data analysis using MySQL.
