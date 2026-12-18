@@ -18,6 +18,27 @@ After cleaning the data, I carried out exploratory analysis to understand the la
 - `Data Cleaning.sql` – Contains the SQL queries used to clean and prepare the dataset.
 - `Exploratory Data Analysis.sql` – Contains the queries used to explore the cleaned dataset and identify patterns in the layoffs data.
 
+
+## Dataset
+
+The dataset used in this project contains information about company layoffs across different industries, countries and locations.
+
+It includes details such as:
+- Company name
+- Location
+- Industry
+- Total number of employees laid off
+- Percentage of employees laid off
+- Date of layoffs
+- Company stage
+- Country
+- Funds raised (in millions)
+
+The dataset was used for both the data cleaning and exploratory data analysis stages of this project.
+
+**Source:** https://www.kaggle.com/datasets/swaptr/layoffs-2022
+
+
 ## 1. Data Cleaning
 
 The data cleaning stage involved preparing the dataset for analysis.
