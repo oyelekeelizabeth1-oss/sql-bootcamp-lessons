@@ -1,4 +1,4 @@
-## SQL Data Cleaning and Exploratory Data Analysis
+# SQL Data Cleaning and Exploratory Data Analysis
 
 ## Project Overview
 
