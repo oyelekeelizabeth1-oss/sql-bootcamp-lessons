@@ -15,7 +15,7 @@ After cleaning the data, I carried out exploratory analysis to understand the la
 
 ## Project Files
 
--[Data Cleaning](Data_cleaning_layoffs.sql) – Contains the SQL queries used to clean and prepare the dataset.
+-[Data Cleaning](Data_cleaning_layoffs..sql) – Contains the SQL queries used to clean and prepare the dataset.
 -[Exploratory data](Exploratory_data_analysis.sql) – Contains the queries used to explore the cleaned dataset and identify patterns in the layoffs data.
 
 
